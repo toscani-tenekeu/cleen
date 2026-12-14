@@ -1,0 +1,7 @@
+<resources>
+    <!-- Cleen is dark only, like Rekko. -->
+    <style name="Theme.cleen_android" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/cleen_bg</item>
+        <item name="colorPrimary">@color/cleen_green</item>
+    </style>
+</resources>
